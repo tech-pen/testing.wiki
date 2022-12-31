@@ -112,4 +112,26 @@ By staying up to date with these trends and technologies, it is possible to take
 ## Conclusion
 In conclusion, ETL testing is a crucial part of the data integration process, as it helps to ensure the accuracy and effectiveness of data integration processes. By following best practices for developing a comprehensive ETL testing plan, testing performance and scalability, debugging defects and issues, and applying data governance principles, it is possible to ensure that data is accurate, complete, and consistent throughout the ETL process. Automated testing and emerging technologies, such as cloud-based solutions and machine learning, can also be leveraged to improve the efficiency and effectiveness of ETL testing. 
 As data becomes increasingly central to business operations, the importance of ETL testing will continue to grow, and it will be important to stay up to date with emerging trends and technologies in the field.
-Key Terms used:
+
+## **Key Terms used:**
+
+
+Term | Definition
+-- | --
+ETL testing | A type of software testing that focuses on verifying the accuracy and effectiveness of data integration processes
+Data warehousing | A process of collecting, storing, and organizing data from various sources in a centralized repository for data analysis and reporting
+Data integration | The process of combining data from multiple sources and formats into a single, coherent view
+Test cases | Specific scenarios or conditions that are used to validate the accuracy and effectiveness of the ETL process
+Test data | The data used to execute test cases and validate the results
+Load testing | A technique for testing the performance and scalability of the ETL process by simulating real-world data volumes and workloads
+Stress testing | A technique for testing the ETL process under extreme workloads to identify system weaknesses and potential failure points
+Performance tuning | The process of optimizing the performance of the ETL process by identifying and addressing bottlenecks and other performance issues
+Root cause analysis | The process of identifying the underlying cause of an issue or defect
+Debugging | The process of identifying and resolving defects and issues in the ETL process
+Data governance | The process of ensuring that data is accurate, complete, and consistent throughout the data integration process
+Data quality checks | Verification processes to ensure that data meets certain standards and is fit for its intended purpose
+Compliance | Adhering to relevant regulations and standards
+Automated testing | Testing that is performed using tools and frameworks that are designed to automate the testing process
+Cloud-based ETL testing solutions | ETL testing tools and frameworks that are hosted in the cloud and accessed via the internet
+Big data | Large volumes of data that are too complex to be processed using traditional data
+
